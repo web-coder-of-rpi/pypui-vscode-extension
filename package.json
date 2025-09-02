@@ -1,0 +1,25 @@
+{
+  "name": "pypixel-ui",
+  "displayName": "PyPixel UI",
+  "description": "Language support for PyPixel UI Script",
+  "version": "0.0.1",
+  "engines": {
+    "vscode": "^1.103.0"
+  },
+  "categories": [
+    "Programming Languages"
+  ],
+  "contributes": {
+    "languages": [{
+      "id": "pypuist",
+      "aliases": ["PyPixel UI Script", "pypuist"],
+      "extensions": [".pypuist"],
+      "configuration": "./language-configuration.json"
+    }],
+    "grammars": [{
+      "language": "pypuist",
+      "scopeName": "source.pypuist",
+      "path": "./syntaxes/pypuist.tmLanguage.json"
+    }]
+  }
+}

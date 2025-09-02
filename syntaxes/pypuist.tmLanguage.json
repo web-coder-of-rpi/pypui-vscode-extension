@@ -1,0 +1,42 @@
+{
+	"$schema": "https://raw.githubusercontent.com/martinring/tmlanguage/master/tmlanguage.json",
+	"name": "PyPixel UI Script",
+	"patterns": [
+		{
+			"include": "#keywords"
+		},
+		{
+			"include": "#strings"
+		}
+	],
+	"repository": {
+		"keywords": {
+			"patterns": [
+				{
+					"name": "keyword.control.pypuist",
+					"match": "\\b(if|while|loop)\\b"
+				},
+				{
+					"name": "keyword.control.programFlow",
+					"match": "\\b(break|stop|exitTab)\\b"
+				},
+				{
+					"name": "keyword.variable.setFormat",
+					"match": "\\b(var\\.format)\\b"
+				}
+			]
+		},
+		"strings": {
+			"name": "string.quoted.double.pypuist",
+			"begin": "\"",
+			"end": "\"",
+			"patterns": [
+				{
+					"name": "constant.character.escape.pypuist",
+					"match": "\\\\."
+				}
+			]
+		}
+	},
+	"scopeName": "source.pypuist"
+}
